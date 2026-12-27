@@ -762,6 +762,50 @@ img { display: block; max-width: 100%; }
 }
 .trial-off strong { color: #dfc073; font-weight: 700; }
 
+/* 1:1 private lesson box */
+.lesson-box {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--navy);
+  border: 1.5px solid var(--gold);
+  color: #f4f1ea;
+}
+.lesson-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.lesson-title { font-size: 15px; font-weight: 800; color: #dfc073; }
+.lesson-sub { margin-top: 3px; font-size: 12.5px; font-weight: 600; color: #d6dde8; }
+.lesson-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--gold-grad);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.lesson-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+@media (min-width: 720px) { .lesson-grid { grid-template-columns: repeat(2, 1fr); } }
+.lesson-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,162,75,0.4);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.lesson-label { font-size: 12px; font-weight: 800; color: #dfc073; letter-spacing: .02em; }
+.lesson-value { font-size: 13.5px; line-height: 1.55; color: #f4f1ea; }
+.lesson-value small { display: block; margin-top: 2px; font-size: 12px; color: #d6dde8; }
+.lesson-value a { color: #f4f1ea; font-weight: 700; text-decoration: none; border-bottom: 1px solid rgba(201,162,75,0.55); }
+
 /* Awards & News */
 .news-list { display: grid; gap: 10px; }
 .news-item {
@@ -1136,6 +1180,34 @@ footer strong { color: var(--navy); }
           <div class="trial-time">21:00~22:00</div>
         </div>
         <div class="trial-off"><strong>일요일 · 공휴일 휴무</strong> · 운영일 사전 예약 후 방문 가능</div>
+      </div>
+      <div class="lesson-box" id="private-lesson">
+        <div class="lesson-head">
+          <div>
+            <strong class="lesson-title">1:1 원포인트 개인레슨 안내</strong>
+            <div class="lesson-sub">자세 · 실전 교정</div>
+          </div>
+          <span class="lesson-badge">사전 예약제</span>
+        </div>
+        <!-- 일정·비용 문구는 아래 data-field="lesson-plan" 칸의 글자만 바꾸면 됩니다 -->
+        <div class="lesson-grid">
+          <div class="lesson-item">
+            <span class="lesson-label">지도</span>
+            <span class="lesson-value">대한검도회 공인 교사 7단 · 선수 출신 관장님 직접 지도</span>
+          </div>
+          <div class="lesson-item">
+            <span class="lesson-label">대상</span>
+            <span class="lesson-value">초등 · 중고등 · 성인<small>기본기 · 자세 교정 · 승단/시합 포인트 지도</small></span>
+          </div>
+          <div class="lesson-item">
+            <span class="lesson-label">일정 / 비용</span>
+            <span class="lesson-value" data-field="lesson-plan">개별 조율 · 사전 상담 안내</span>
+          </div>
+          <div class="lesson-item">
+            <span class="lesson-label">문의</span>
+            <span class="lesson-value"><a href="tel:01033886653">010-3388-6653</a> / <a href="tel:0313131141">031-313-1141</a><small>시흥시 은행동 · 은계지구</small></span>
+          </div>
+        </div>
       </div>
     </div>
 

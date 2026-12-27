@@ -709,6 +709,59 @@ img { display: block; max-width: 100%; }
 }
 .fee-prev { font-size: 11px; color: #738099; }
 
+/* Free trial box */
+.trial-box {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--navy);
+  border: 1.5px solid var(--gold);
+  color: #f4f1ea;
+}
+.trial-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.trial-title { font-size: 15px; font-weight: 800; color: #dfc073; }
+.trial-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--gold-grad);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.trial-times {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+@media (min-width: 720px) { .trial-times { grid-template-columns: repeat(4, 1fr); } }
+.trial-time {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,162,75,0.4);
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+  font-family: "Barlow Condensed", "Pretendard", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: #f4f1ea;
+  white-space: nowrap;
+}
+.trial-off {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: #d6dde8;
+  line-height: 1.5;
+}
+.trial-off strong { color: #dfc073; font-weight: 700; }
+
 /* Awards & News */
 .news-list { display: grid; gap: 10px; }
 .news-item {
@@ -1070,7 +1123,20 @@ footer strong { color: var(--navy); }
           <tr><td class="time">21:00 ~ 22:30</td><td style="text-align:right;"><strong>4부 수련</strong></td></tr>
         </tbody>
       </table>
-      <p style="margin-top:12px;font-size:12px;color:var(--muted);">* 2~3개월마다 정기 승급심사, 승단 심사 전 강습회 진행 · 1회 무료체험 상시 접수 중 (방문 전 전화 확인 권장)</p>
+      <p style="margin-top:12px;font-size:12px;color:var(--muted);">* 2~3개월마다 정기 승급심사, 승단 심사 전 강습회 진행</p>
+      <div class="trial-box">
+        <div class="trial-head">
+          <strong class="trial-title">1회 무료체험 수업 안내</strong>
+          <span class="trial-badge">사전 예약 필수</span>
+        </div>
+        <div class="trial-times">
+          <div class="trial-time">15:30~16:20</div>
+          <div class="trial-time">17:10~18:00</div>
+          <div class="trial-time">19:00~20:00</div>
+          <div class="trial-time">21:00~22:00</div>
+        </div>
+        <div class="trial-off"><strong>일요일 · 공휴일 휴무</strong> · 운영일 사전 예약 후 방문 가능</div>
+      </div>
     </div>
 
     <div class="card card-gold" style="margin-top:14px;">
